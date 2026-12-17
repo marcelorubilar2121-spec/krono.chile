@@ -1,0 +1,290 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Ilustración de la Gran Palmera de Los Copihues">
+  <defs>
+    <!-- Twilight-to-golden Chilean sunset sky -->
+    <linearGradient id="sky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0b1528"/>
+      <stop offset="32%" stop-color="#173052"/>
+      <stop offset="62%" stop-color="#7c3f2c"/>
+      <stop offset="82%" stop-color="#d97706"/>
+      <stop offset="100%" stop-color="#fcd34d"/>
+    </linearGradient>
+
+    <!-- Warm sun glow -->
+    <radialGradient id="sunGlow" cx="50%" cy="62%" r="42%">
+      <stop offset="0%" stop-color="#fef3c7" stop-opacity="0.92"/>
+      <stop offset="28%" stop-color="#fbbf24" stop-opacity="0.55"/>
+      <stop offset="65%" stop-color="#ea580c" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0b1528" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Distant Andes mountain gradient -->
+    <linearGradient id="andesFar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#334a6e"/>
+      <stop offset="100%" stop-color="#17243b"/>
+    </linearGradient>
+
+    <linearGradient id="andesNear" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1f314d"/>
+      <stop offset="100%" stop-color="#0d1729"/>
+    </linearGradient>
+
+    <!-- Trunk shading -->
+    <linearGradient id="trunkGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2c241d"/>
+      <stop offset="45%" stop-color="#57473a"/>
+      <stop offset="78%" stop-color="#8c7258"/>
+      <stop offset="100%" stop-color="#d9a86c"/>
+    </linearGradient>
+
+    <!-- Frond gradients -->
+    <linearGradient id="frondDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#064e3b"/>
+      <stop offset="65%" stop-color="#047857"/>
+      <stop offset="100%" stop-color="#0f2922"/>
+    </linearGradient>
+
+    <linearGradient id="frondBright" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="60%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#065f46"/>
+    </linearGradient>
+
+    <linearGradient id="frondGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="70%" stop-color="#84cc16"/>
+      <stop offset="100%" stop-color="#facc15"/>
+    </linearGradient>
+
+    <!-- Copihue crimson petal -->
+    <linearGradient id="copihueRed" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fb7185"/>
+      <stop offset="45%" stop-color="#e11d48"/>
+      <stop offset="100%" stop-color="#881337"/>
+    </linearGradient>
+
+    <!-- Antique gold lettering & frame -->
+    <linearGradient id="goldText" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fef9c3"/>
+      <stop offset="42%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#b45309"/>
+    </linearGradient>
+
+    <!-- Bottom ribbon gradient -->
+    <linearGradient id="bannerBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#09151a" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#060d14" stop-opacity="0.98"/>
+    </linearGradient>
+
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Sky & Sun -->
+  <rect width="1280" height="720" fill="url(#sky)"/>
+  <rect width="1280" height="720" fill="url(#sunGlow)"/>
+
+  <!-- Subtle stars in upper twilight sky -->
+  <g fill="#fef3c7" opacity="0.65">
+    <circle cx="140" cy="78" r="2"/>
+    <circle cx="265" cy="112" r="1.5"/>
+    <circle cx="388" cy="54" r="1.8"/>
+    <circle cx="892" cy="64" r="2"/>
+    <circle cx="1020" cy="95" r="1.5"/>
+    <circle cx="1148" cy="68" r="2.2"/>
+    <circle cx="965" cy="148" r="1.4"/>
+    <circle cx="205" cy="175" r="1.3"/>
+  </g>
+
+  <!-- Warm sunset sun disc -->
+  <circle cx="640" cy="450" r="130" fill="#fde68a" opacity="0.28"/>
+  <circle cx="640" cy="450" r="82" fill="#fef3c7" opacity="0.45"/>
+
+  <!-- Soft atmospheric clouds -->
+  <g opacity="0.24" fill="#fed7aa">
+    <ellipse cx="260" cy="270" rx="190" ry="20"/>
+    <ellipse cx="1020" cy="245" rx="210" ry="22"/>
+    <ellipse cx="860" cy="340" rx="150" ry="15"/>
+    <ellipse cx="380" cy="355" rx="165" ry="14"/>
+  </g>
+
+  <!-- Cordillera de los Andes (far snow-capped peaks) -->
+  <path d="M0 510 L110 385 L210 430 L345 320 L465 405 L575 335 L695 415 L815 305 L945 395 L1075 330 L1190 400 L1280 365 L1280 610 L0 610 Z" fill="url(#andesFar)"/>
+  <!-- Sunlit snow ridges on Andes -->
+  <g fill="#fde68a" opacity="0.34">
+    <polygon points="345,320 398,365 362,368 345,342 318,365"/>
+    <polygon points="575,335 620,375 592,374 575,355 552,370"/>
+    <polygon points="815,305 874,358 836,356 815,332 782,354"/>
+    <polygon points="1075,330 1124,372 1095,370 1075,350 1050,368"/>
+  </g>
+
+  <!-- Foothills & San Bernardo valley silhouette -->
+  <path d="M0 535 Q200 470 410 520 T860 512 T1280 495 L1280 630 L0 630 Z" fill="url(#andesNear)"/>
+
+  <!-- Neighborhood horizon & distant silhouettes -->
+  <g fill="#0c1523">
+    <path d="M0 570 L1280 570 L1280 720 L0 720 Z"/>
+    <!-- Subtle neighborhood houses & trees -->
+    <polygon points="120,570 155,542 190,570"/>
+    <rect x="128" y="555" width="54" height="20"/>
+    <polygon points="210,570 250,545 290,570"/>
+    <rect x="218" y="556" width="64" height="18"/>
+    <polygon points="960,570 1005,540 1050,570"/>
+    <rect x="970" y="554" width="70" height="20"/>
+    <polygon points="1075,570 1110,546 1145,570"/>
+    <circle cx="88" cy="552" r="28"/>
+    <circle cx="330" cy="555" r="24"/>
+    <circle cx="410" cy="560" r="20"/>
+    <circle cx="885" cy="554" r="26"/>
+    <circle cx="1185" cy="548" r="32"/>
+  </g>
+
+  <!-- GRAND 30-METER CHILEAN PALM TREE -->
+  <g id="grand-palm">
+    <!-- Majestic towering slightly-curved trunk -->
+    <path d="M614 605 C618 490 622 365 628 242 L652 242 C658 365 664 490 672 605 Z" fill="url(#trunkGrad)"/>
+
+    <!-- Characteristic horizontal botanical trunk rings of Jubaea chilensis -->
+    <g stroke="#1c140e" stroke-opacity="0.48" stroke-width="2.2" fill="none">
+      <path d="M627 265 Q640 270 653 265"/>
+      <path d="M626 286 Q640 291 654 286"/>
+      <path d="M625 308 Q640 313 655 308"/>
+      <path d="M624 330 Q640 336 656 330"/>
+      <path d="M623 354 Q640 360 657 354"/>
+      <path d="M622 378 Q641 384 659 378"/>
+      <path d="M621 404 Q641 410 660 404"/>
+      <path d="M620 430 Q642 436 662 430"/>
+      <path d="M619 458 Q642 465 664 458"/>
+      <path d="M618 486 Q643 493 666 486"/>
+      <path d="M617 516 Q643 523 668 516"/>
+      <path d="M616 546 Q644 553 670 546"/>
+      <path d="M615 576 Q644 584 671 576"/>
+    </g>
+
+    <!-- Warm sunset rim light along right edge of trunk -->
+    <path d="M651 248 C656 365 662 488 669 598" stroke="#fde68a" stroke-opacity="0.52" stroke-width="3" fill="none"/>
+
+    <!-- Back layer of sweeping palm fronds -->
+    <g fill="url(#frondDark)">
+      <!-- Far lower-left arching frond -->
+      <path d="M636 244 C560 226 485 268 430 338 C495 292 565 264 636 258 Z"/>
+      <!-- Far lower-right arching frond -->
+      <path d="M644 244 C720 226 795 268 850 338 C785 292 715 264 644 258 Z"/>
+      <!-- Wide left frond -->
+      <path d="M636 238 C535 190 438 205 375 260 C455 232 548 228 636 252 Z"/>
+      <!-- Wide right frond -->
+      <path d="M644 238 C745 190 842 205 905 260 C825 232 732 228 644 252 Z"/>
+    </g>
+
+    <!-- Mid layer of lush emerald fronds with serrated leaflet feel -->
+    <g fill="url(#frondBright)">
+      <!-- Upper-left sweeping frond -->
+      <path d="M636 234 C545 148 452 135 390 175 C466 168 552 190 636 246 Z"/>
+      <!-- Upper-right sweeping frond -->
+      <path d="M644 234 C735 148 828 135 890 175 C814 168 728 190 644 246 Z"/>
+      <!-- High left crown frond -->
+      <path d="M638 232 C585 128 525 84 466 96 C532 118 588 164 638 242 Z"/>
+      <!-- High right crown frond -->
+      <path d="M642 232 C695 128 755 84 814 96 C748 118 692 164 642 242 Z"/>
+      <!-- Center-top soaring crown fronds -->
+      <path d="M638 230 C618 138 594 84 562 56 C605 96 626 154 640 236 Z"/>
+      <path d="M642 230 C662 138 686 84 718 56 C675 96 654 154 640 236 Z"/>
+      <path d="M640 228 C632 142 634 86 640 44 C648 86 649 142 642 228 Z"/>
+    </g>
+
+    <!-- Sunlit golden-emerald foreground frond highlights & ribs -->
+    <g fill="none" stroke="url(#frondGold)" stroke-width="3" stroke-linecap="round" opacity="0.88">
+      <path d="M640 238 C550 165 462 152 404 176"/>
+      <path d="M640 238 C730 165 818 152 876 176"/>
+      <path d="M640 242 C535 204 446 218 390 256"/>
+      <path d="M640 242 C745 204 834 218 890 256"/>
+      <path d="M640 235 C590 138 532 98 480 102"/>
+      <path d="M640 235 C690 138 748 98 800 102"/>
+      <path d="M640 232 C636 146 636 96 640 54"/>
+    </g>
+
+    <!-- Fine drooping palm leaflet strokes -->
+    <g stroke="#065f46" stroke-width="2.2" stroke-linecap="round" opacity="0.85">
+      <line x1="480" y1="215" x2="466" y2="255"/>
+      <line x1="505" y1="212" x2="494" y2="252"/>
+      <line x1="530" y1="212" x2="520" y2="252"/>
+      <line x1="556" y1="216" x2="548" y2="254"/>
+      <line x1="800" y1="215" x2="814" y2="255"/>
+      <line x1="775" y1="212" x2="786" y2="252"/>
+      <line x1="750" y1="212" x2="760" y2="252"/>
+      <line x1="724" y1="216" x2="732" y2="254"/>
+      <line x1="510" y1="168" x2="494" y2="200"/>
+      <line x1="538" y1="172" x2="525" y2="205"/>
+      <line x1="770" y1="168" x2="786" y2="200"/>
+      <line x1="742" y1="172" x2="755" y2="205"/>
+    </g>
+
+    <!-- Crown heart cluster -->
+    <ellipse cx="640" cy="242" rx="22" ry="15" fill="#14532d"/>
+    <ellipse cx="640" cy="246" rx="16" ry="9" fill="#451a03" opacity="0.7"/>
+  </g>
+
+  <!-- Decorative Golden Inner Frame -->
+  <rect x="22" y="22" width="1236" height="676" rx="22" fill="none" stroke="url(#goldText)" stroke-width="3" opacity="0.72"/>
+  <rect x="32" y="32" width="1216" height="656" rx="16" fill="none" stroke="#34d399" stroke-width="1.2" opacity="0.35"/>
+
+  <!-- Bottom Engraved Nameplate Banner -->
+  <path d="M0 594 L1280 594 L1280 720 L0 720 Z" fill="url(#bannerBg)"/>
+  <line x1="64" y1="594" x2="1216" y2="594" stroke="url(#goldText)" stroke-width="2.5" opacity="0.88"/>
+  <line x1="180" y1="602" x2="1100" y2="602" stroke="#34d399" stroke-width="1" opacity="0.45"/>
+
+  <!-- Left Chilean Copihue Bellflowers Ornament -->
+  <g transform="translate(155, 622)">
+    <path d="M-95 40 C-55 5 -20 -18 28 -10" stroke="#10b981" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <ellipse cx="-52" cy="14" rx="18" ry="8" transform="rotate(-25 -52 14)" fill="#059669"/>
+    <ellipse cx="-14" cy="-16" rx="16" ry="7" transform="rotate(15 -14 -16)" fill="#047857"/>
+    <!-- Hanging crimson copihue bell -->
+    <g transform="translate(8, -6) rotate(14)">
+      <path d="M0 0 C-12 14 -16 36 -8 52 C-2 58 2 58 8 52 C16 36 12 14 0 0 Z" fill="url(#copihueRed)"/>
+      <path d="M-8 50 L-13 60 L-2 54 M8 50 L13 60 L2 54 M0 52 L0 63" stroke="#fda4af" stroke-width="2" fill="none" stroke-linecap="round"/>
+      <circle cx="0" cy="54" r="3" fill="#fde047"/>
+    </g>
+    <!-- Second copihue bud -->
+    <g transform="translate(-40, 22) rotate(-18) scale(0.78)">
+      <path d="M0 0 C-11 14 -14 34 -7 48 C-2 54 2 54 7 48 C14 34 11 14 0 0 Z" fill="url(#copihueRed)"/>
+      <circle cx="0" cy="50" r="2.8" fill="#fde047"/>
+    </g>
+  </g>
+
+  <!-- Right Chilean Copihue Bellflowers Ornament (mirrored) -->
+  <g transform="translate(1125, 622) scale(-1, 1)">
+    <path d="M-95 40 C-55 5 -20 -18 28 -10" stroke="#10b981" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <ellipse cx="-52" cy="14" rx="18" ry="8" transform="rotate(-25 -52 14)" fill="#059669"/>
+    <ellipse cx="-14" cy="-16" rx="16" ry="7" transform="rotate(15 -14 -16)" fill="#047857"/>
+    <g transform="translate(8, -6) rotate(14)">
+      <path d="M0 0 C-12 14 -16 36 -8 52 C-2 58 2 58 8 52 C16 36 12 14 0 0 Z" fill="url(#copihueRed)"/>
+      <path d="M-8 50 L-13 60 L-2 54 M8 50 L13 60 L2 54 M0 52 L0 63" stroke="#fda4af" stroke-width="2" fill="none" stroke-linecap="round"/>
+      <circle cx="0" cy="54" r="3" fill="#fde047"/>
+    </g>
+    <g transform="translate(-40, 22) rotate(-18) scale(0.78)">
+      <path d="M0 0 C-11 14 -14 34 -7 48 C-2 54 2 54 7 48 C14 34 11 14 0 0 Z" fill="url(#copihueRed)"/>
+      <circle cx="0" cy="50" r="2.8" fill="#fde047"/>
+    </g>
+  </g>
+
+  <!-- Ornate Diamond Flourishes flanking the title -->
+  <polygon points="250,656 260,648 270,656 260,664" fill="#fbbf24" opacity="0.85"/>
+  <polygon points="1010,656 1020,648 1030,656 1020,664" fill="#fbbf24" opacity="0.85"/>
+
+  <!-- BOLD ANTIQUE GOLD LETTERING: LOS COPIHUES -->
+  <text
+    x="640"
+    y="675"
+    text-anchor="middle"
+    font-family="Cinzel, Georgia, 'Times New Roman', serif"
+    font-size="66"
+    font-weight="800"
+    letter-spacing="12"
+    fill="url(#goldText)"
+    filter="url(#softGlow)"
+  >LOS COPIHUES</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#052e16"/>
+      <stop offset="55%" stop-color="#14532d"/>
+      <stop offset="100%" stop-color="#090d16"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="70%" cy="32%" r="42%">
+      <stop offset="0%" stop-color="#86efac" stop-opacity="0.62"/>
+      <stop offset="55%" stop-color="#22c55e" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#052e16" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="320" fill="url(#bg)"/>
+  <circle cx="448" cy="102" r="148" fill="url(#sun)"/>
+  <circle cx="448" cy="102" r="32" fill="#dcfce7" opacity="0.78"/>
+  <!-- Prehistoric Andean volcanic horizon -->
+  <path d="M0 218 L92 145 L186 196 L312 120 L424 182 L530 135 L640 176 L640 320 L0 320 Z" fill="#072216"/>
+  <!-- Ancient Jurassic shore & mist -->
+  <ellipse cx="320" cy="276" rx="310" ry="38" fill="#22c55e" opacity="0.2"/>
+  <!-- Sauropod dinosaur silhouette -->
+  <g fill="#04150e" transform="translate(135 128)">
+    <path d="M18 128 C58 118 86 108 112 90 C138 72 178 72 204 86 C224 72 246 44 264 16 C270 8 282 8 292 16 C296 20 294 28 284 28 C276 28 272 28 268 32 C254 58 240 86 226 106 L232 152 L212 152 L204 118 L156 118 L148 152 L128 152 L134 114 C104 124 62 132 18 134 Z"/>
+  </g>
+  <!-- Prehistoric ferns & fossil footprints -->
+  <g stroke="#4ade80" stroke-opacity="0.55" stroke-width="2.5" stroke-linecap="round">
+    <path d="M470 286 L486 266 M486 266 L486 250 M486 266 L500 256"/>
+    <path d="M530 270 L544 252 M544 252 L544 238 M544 252 L556 244"/>
+  </g>
+</svg>

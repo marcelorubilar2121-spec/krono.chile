@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320" role="img" aria-label="Medalla Cronista del Casco Antiguo">
+  <defs>
+    <radialGradient id="sapphireCore" cx="50%" cy="42%" r="58%">
+      <stop offset="0%" stop-color="#1d4ed8"/>
+      <stop offset="58%" stop-color="#172554"/>
+      <stop offset="100%" stop-color="#090f24"/>
+    </radialGradient>
+    <linearGradient id="gold2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef9c3"/>
+      <stop offset="38%" stop-color="#fbbf24"/>
+      <stop offset="72%" stop-color="#d97706"/>
+      <stop offset="100%" stop-color="#78350f"/>
+    </linearGradient>
+    <linearGradient id="ribbonBlue" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e3a8a"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+
+  <circle cx="160" cy="156" r="144" fill="none" stroke="url(#gold2)" stroke-width="2" stroke-dasharray="5 7" opacity="0.5"/>
+  <path d="M116 254 L94 308 L128 292 L148 312 L156 262 Z" fill="url(#ribbonBlue)" stroke="url(#gold2)" stroke-width="2"/>
+  <path d="M204 254 L226 308 L192 292 L172 312 L164 262 Z" fill="url(#ribbonBlue)" stroke="url(#gold2)" stroke-width="2"/>
+
+  <circle cx="160" cy="154" r="124" fill="url(#gold2)"/>
+  <circle cx="160" cy="154" r="114" fill="#0c1530" stroke="#fef08a" stroke-width="2"/>
+  <circle cx="160" cy="154" r="105" fill="url(#sapphireCore)" stroke="url(#gold2)" stroke-width="2.5"/>
+  <circle cx="160" cy="154" r="95" fill="none" stroke="#93c5fd" stroke-width="1" stroke-dasharray="3 5" opacity="0.5"/>
+
+  <!-- Three golden stars for the 3 historic streets -->
+  <g fill="#fef08a">
+    <polygon points="160,64 163.5,73 173,73.5 165.5,79.5 168,89 160,83.5 152,89 154.5,79.5 147,73.5 156.5,73"/>
+    <polygon points="122,78 124.5,84.5 131.5,85 126,89.2 127.8,96 122,92 116.2,96 118,89.2 112.5,85 119.5,84.5" opacity="0.9"/>
+    <polygon points="198,78 200.5,84.5 207.5,85 202,89.2 203.8,96 198,92 192.2,96 194,89.2 188.5,85 195.5,84.5" opacity="0.9"/>
+  </g>
+
+  <!-- Neoclassical Bolsa / Colonial Archway + Cobblestone Emblem -->
+  <g fill="url(#gold2)">
+    <polygon points="104,132 160,100 216,132"/>
+    <rect x="108" y="132" width="104" height="8"/>
+    <rect x="116" y="140" width="12" height="56"/>
+    <rect x="142" y="140" width="12" height="56"/>
+    <rect x="166" y="140" width="12" height="56"/>
+    <rect x="192" y="140" width="12" height="56"/>
+    <rect x="100" y="196" width="120" height="8" rx="3"/>
+  </g>
+
+  <path d="M46 218 L274 218 L264 252 L56 252 Z" fill="url(#ribbonBlue)" stroke="url(#gold2)" stroke-width="2.5"/>
+  <text
+    x="160"
+    y="240"
+    text-anchor="middle"
+    font-family="Cinzel, Georgia, serif"
+    font-size="14"
+    font-weight="800"
+    letter-spacing="1.8"
+    fill="#fef08a"
+  >CASCO ANTIGUO</text>
+</svg>

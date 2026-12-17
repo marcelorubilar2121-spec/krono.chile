@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 140" fill="none">
+  <defs>
+    <radialGradient id="gBg" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#f5e3b8"/>
+      <stop offset="65%" stop-color="#c99542"/>
+      <stop offset="100%" stop-color="#6b4416"/>
+    </radialGradient>
+  </defs>
+  <circle cx="70" cy="70" r="64" fill="url(#gBg)" stroke="#3d240b" stroke-width="4"/>
+  <circle cx="70" cy="70" r="54" fill="#23160a" stroke="#f5d78e" stroke-width="2" stroke-dasharray="4 3"/>
+  <!-- Naturalist Paw Emblem -->
+  <ellipse cx="70" cy="82" rx="18" ry="15" fill="#f5d78e"/>
+  <circle cx="48" cy="59" r="8" fill="#f5d78e"/>
+  <circle cx="62" cy="48" r="8.5" fill="#f5d78e"/>
+  <circle cx="78" cy="48" r="8.5" fill="#f5d78e"/>
+  <circle cx="92" cy="59" r="8" fill="#f5d78e"/>
+  <path d="M40 108 Q70 120 100 108" stroke="#d97706" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

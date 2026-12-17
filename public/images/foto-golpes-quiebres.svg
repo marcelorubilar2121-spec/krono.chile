@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1736"/>
+      <stop offset="55%" stop-color="#1D4ED8"/>
+      <stop offset="100%" stop-color="#450a0a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="38%" r="55%">
+      <stop offset="0%" stop-color="rgba(254, 240, 138, 0.26)"/>
+      <stop offset="65%" stop-color="rgba(220, 38, 38, 0.14)"/>
+      <stop offset="100%" stop-color="rgba(11, 23, 54, 0)"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <rect width="800" height="450" fill="url(#glow)"/>
+  <rect x="22" y="22" width="756" height="406" rx="18" stroke="#DC2626" stroke-width="3" stroke-opacity="0.7"/>
+  <!-- Classical Republican Colonnade / Monument Silhouette -->
+  <path d="M170 345 H630 M195 325 H605" stroke="#F8FAFC" stroke-width="6" stroke-linecap="round"/>
+  <path d="M210 185 L400 112 L590 185 Z" fill="#0f172a" stroke="#DC2626" stroke-width="4"/>
+  <rect x="200" y="185" width="400" height="18" fill="#1e293b" stroke="#F8FAFC" stroke-width="2.5"/>
+  <!-- Columns -->
+  <g fill="#e2e8f0" stroke="#0f172a" stroke-width="2">
+    <rect x="235" y="203" width="26" height="122" rx="3"/>
+    <rect x="310" y="203" width="26" height="122" rx="3"/>
+    <rect x="387" y="203" width="26" height="122" rx="3"/>
+    <rect x="464" y="203" width="26" height="122" rx="3"/>
+    <rect x="539" y="203" width="26" height="122" rx="3"/>
+  </g>
+  <!-- Fracture line symbolizing institutional rupture -->
+  <path d="M400 120 L388 158 L412 188 L392 238 L416 286 L396 345" stroke="#DC2626" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="400" y="395" text-anchor="middle" fill="#F8FAFC" font-family="Georgia, serif" font-size="22" font-weight="bold" letter-spacing="4">GOLPES Y QUIEBRES · MEMORIA REPUBLICANA</text>
+</svg>

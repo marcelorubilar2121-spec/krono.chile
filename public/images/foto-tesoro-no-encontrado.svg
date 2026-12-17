@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <defs>
+    <radialGradient id="parchBg" cx="50%" cy="48%" r="72%">
+      <stop offset="0%" stop-color="#f5e6c4" />
+      <stop offset="58%" stop-color="#d7b982" />
+      <stop offset="100%" stop-color="#6b4b22" />
+    </radialGradient>
+    <radialGradient id="whiteStain" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.88" />
+      <stop offset="52%" stop-color="#ffffff" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="goldBand" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fde68a" />
+      <stop offset="50%" stop-color="#d97706" />
+      <stop offset="100%" stop-color="#78350f" />
+    </linearGradient>
+  </defs>
+
+  <rect width="640" height="360" fill="url(#parchBg)" />
+  <rect x="16" y="16" width="608" height="328" rx="16" stroke="#5c3d15" stroke-width="2.5" opacity="0.7" />
+  <rect x="24" y="24" width="592" height="312" rx="12" stroke="#7c5422" stroke-width="1" stroke-dasharray="6 5" opacity="0.55" />
+
+  <!-- Stylized Cordillera Mountains & Valley Trail -->
+  <path d="M55 245 L145 145 L215 215 L310 118 L415 225 L495 152 L585 245" stroke="#6b4b22" stroke-width="2.5" fill="none" opacity="0.45" />
+  <path d="M90 278 C175 242, 235 288, 320 245 C405 202, 465 256, 548 214" stroke="#7c2d12" stroke-width="3" stroke-dasharray="9 7" fill="none" opacity="0.75" />
+
+  <!-- White Diffused Burial Halo + Black $ Emblem -->
+  <circle cx="320" cy="176" r="108" fill="url(#whiteStain)" />
+  <circle cx="320" cy="176" r="56" stroke="#1c1917" stroke-width="2" stroke-dasharray="5 5" opacity="0.45" />
+  <text x="320" y="206" text-anchor="middle" fill="#000000" font-family="Georgia, serif" font-size="94" font-weight="900">$</text>
+
+  <!-- Red X Treasure Mark on Right -->
+  <g transform="translate(508 205)">
+    <path d="M-16 -16 L16 16 M16 -16 L-16 16" stroke="#dc2626" stroke-width="6.5" stroke-linecap="round" />
+  </g>
+
+  <!-- Antique Compass Rose on Left -->
+  <g transform="translate(120 120)">
+    <circle cx="0" cy="0" r="34" stroke="#5c3d15" stroke-width="2" fill="#f5e6c4" fill-opacity="0.45" />
+    <path d="M0 -30 L7 -7 L30 0 L7 7 L0 30 L-7 7 L-30 0 L-7 -7 Z" fill="url(#goldBand)" stroke="#451a03" stroke-width="1.2" />
+    <text x="0" y="-37" text-anchor="middle" fill="#451a03" font-family="Georgia, serif" font-size="11" font-weight="bold">N</text>
+  </g>
+
+  <text x="320" y="318" text-anchor="middle" fill="#3b230a" font-family="Georgia, serif" font-size="16" font-weight="bold" letter-spacing="3">
+    TESOROS NO ENCONTRADOS · REGIÓN METROPOLITANA
+  </text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1c0a04"/>
+      <stop offset="60%" stop-color="#431407"/>
+      <stop offset="100%" stop-color="#090d16"/>
+    </linearGradient>
+    <radialGradient id="torch" cx="50%" cy="62%" r="45%">
+      <stop offset="0%" stop-color="#fb923c" stop-opacity="0.72"/>
+      <stop offset="55%" stop-color="#ea580c" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#090d16" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="320" fill="url(#bg)"/>
+  <rect width="640" height="320" fill="url(#torch)"/>
+  <!-- Concentric 19th-century brick tunnel arches -->
+  <path d="M120 320 V170 A200 155 0 0 1 520 170 V320" stroke="#fdba74" stroke-opacity="0.35" stroke-width="14"/>
+  <path d="M185 320 V185 A135 110 0 0 1 455 185 V320" stroke="#fb923c" stroke-opacity="0.48" stroke-width="10"/>
+  <path d="M245 320 V200 A75 68 0 0 1 395 200 V320" fill="#090508" stroke="#fef08a" stroke-opacity="0.65" stroke-width="4"/>
+  <circle cx="320" cy="210" r="14" fill="#fef08a" opacity="0.85"/>
+</svg>

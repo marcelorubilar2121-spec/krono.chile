@@ -1,0 +1,207 @@
+@import "tailwindcss";
+@import "maplibre-gl/dist/maplibre-gl.css";
+
+:root {
+  --font-display: "Cinzel", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: #090d16;
+  color: #f8fafc;
+  font-family: var(--font-sans);
+  overscroll-behavior: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+/* MapLibre GL 3D Canvas Styling */
+.maplibregl-map {
+  background: #070d19;
+  font-family: var(--font-sans);
+}
+
+/* Red Dead Redemption 2 (1899) Cartographic Parchment Theme (Aged Ochre + Sepia-Celeste Water) */
+.map3d-parchment,
+.map-parchment {
+  background: #d4b174;
+  font-family: "Cinzel", Georgia, "Times New Roman", serif;
+}
+
+.map3d-parchment .maplibregl-map,
+.map-parchment .leaflet-container {
+  background: #d4b174;
+  font-family: "Cinzel", Georgia, "Times New Roman", serif;
+}
+
+/* Light vintage finish on vector canvas so aged ochre land AND aged sepia-celeste water both stay rich & true */
+.map3d-parchment canvas.maplibregl-canvas {
+  filter: sepia(0.14) contrast(1.08) brightness(0.97) saturate(0.94);
+}
+
+.map-parchment .leaflet-tile-pane {
+  filter: sepia(0.42) contrast(1.12) brightness(0.95) saturate(0.84) hue-rotate(-6deg);
+}
+
+.map3d-parchment .maplibregl-ctrl-attrib.maplibregl-compact,
+.map-parchment .leaflet-control-attribution {
+  background: rgba(244, 232, 209, 0.84) !important;
+  color: #2c1e16 !important;
+  border: 1px solid rgba(44, 30, 22, 0.55) !important;
+  font-family: "Cinzel", Georgia, "Times New Roman", serif !important;
+}
+
+.map3d-parchment .maplibregl-ctrl-attrib a,
+.map-parchment .leaflet-control-attribution a {
+  color: #8b1e1e !important;
+}
+
+.map3d-parchment .maplibregl-ctrl-attrib-button {
+  filter: none;
+  opacity: 0.78;
+}
+
+/* Classic serif typography for map labels, distances, and titles when Parchment (RDR2) theme is active */
+[data-shell-theme="parchment"] {
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+[data-shell-theme="parchment"] h1,
+[data-shell-theme="parchment"] h2,
+[data-shell-theme="parchment"] h3,
+[data-shell-theme="parchment"] .font-display {
+  font-family: "Cinzel", Georgia, "Times New Roman", serif;
+}
+
+.map3d-dark canvas.maplibregl-canvas {
+  filter: contrast(1.05) saturate(1.12);
+}
+
+.virtual-mode-3d .maplibregl-canvas {
+  cursor: crosshair !important;
+}
+
+.maplibregl-ctrl-attrib.maplibregl-compact {
+  background: rgba(9, 13, 22, 0.72) !important;
+  color: rgba(148, 163, 184, 0.8) !important;
+  border: 1px solid rgba(251, 191, 36, 0.2) !important;
+  backdrop-filter: blur(8px);
+}
+
+.maplibregl-ctrl-attrib a {
+  color: rgba(251, 191, 36, 0.85) !important;
+}
+
+.maplibregl-ctrl-attrib-button {
+  filter: invert(1) opacity(0.75);
+}
+
+/* Game marker & sonar radar animations */
+@keyframes sonarWave {
+  0% {
+    transform: scale(0.35);
+    opacity: 0.85;
+  }
+  70% {
+    transform: scale(2.4);
+    opacity: 0.12;
+  }
+  100% {
+    transform: scale(2.7);
+    opacity: 0;
+  }
+}
+
+@keyframes radarSweep {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes treasurePulse {
+  0% {
+    transform: scale(0.9);
+    opacity: 0.9;
+  }
+  70% {
+    transform: scale(2.05);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(2.05);
+    opacity: 0;
+  }
+}
+
+@keyframes markerBounce {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.animate-sonar-wave-1 {
+  animation: sonarWave 2.7s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+.animate-sonar-wave-2 {
+  animation: sonarWave 2.7s cubic-bezier(0.16, 1, 0.3, 1) 0.9s infinite;
+}
+
+.animate-sonar-wave-3 {
+  animation: sonarWave 2.7s cubic-bezier(0.16, 1, 0.3, 1) 1.8s infinite;
+}
+
+.animate-radar-sweep {
+  animation: radarSweep 4.5s linear infinite;
+}
+
+.animate-treasure-pulse {
+  animation: treasurePulse 1.6s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+.animate-marker-bounce {
+  animation: markerBounce 2.5s ease-in-out infinite;
+}
+
+.animate-float-slow {
+  animation: markerBounce 2.2s ease-in-out infinite;
+}
+
+.legendary-shimmer {
+  background-image: linear-gradient(
+    110deg,
+    transparent 25%,
+    rgba(253, 224, 71, 0.16) 50%,
+    transparent 75%
+  );
+  background-size: 220% 100%;
+  animation: shimmer 4s linear infinite;
+}
+
+/* Crosshair cursor when Virtual Explorer debug mode is active */
+.virtual-mode-active .leaflet-container {
+  cursor: crosshair !important;
+}

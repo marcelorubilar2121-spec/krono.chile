@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320" role="img" aria-label="Medalla de Casonas Históricas Embrujadas y Patrimoniales">
+  <defs>
+    <radialGradient id="purpleCore" cx="50%" cy="42%" r="58%">
+      <stop offset="0%" stop-color="#4c1d95"/>
+      <stop offset="58%" stop-color="#271047"/>
+      <stop offset="100%" stop-color="#110620"/>
+    </radialGradient>
+    <linearGradient id="antiqueGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef9c3"/>
+      <stop offset="35%" stop-color="#fbbf24"/>
+      <stop offset="70%" stop-color="#d97706"/>
+      <stop offset="100%" stop-color="#78350f"/>
+    </linearGradient>
+    <linearGradient id="ribbonGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#581c87"/>
+      <stop offset="100%" stop-color="#2e1065"/>
+    </linearGradient>
+    <filter id="glow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Subtle outer arcane halo -->
+  <circle cx="160" cy="156" r="144" fill="none" stroke="url(#antiqueGold)" stroke-width="2" stroke-dasharray="5 7" opacity="0.5"/>
+
+  <!-- Top gothic ribbon tails -->
+  <path d="M116 254 L94 308 L128 292 L148 312 L156 262 Z" fill="url(#ribbonGrad)" stroke="url(#antiqueGold)" stroke-width="2"/>
+  <path d="M204 254 L226 308 L192 292 L172 312 L164 262 Z" fill="url(#ribbonGrad)" stroke="url(#antiqueGold)" stroke-width="2"/>
+
+  <!-- Outer scalloped golden crest -->
+  <circle cx="160" cy="154" r="124" fill="url(#antiqueGold)"/>
+  <circle cx="160" cy="154" r="114" fill="#17092b" stroke="#fef08a" stroke-width="2"/>
+  <circle cx="160" cy="154" r="105" fill="url(#purpleCore)" stroke="url(#antiqueGold)" stroke-width="2.5"/>
+
+  <!-- Subtle gothic inner ornamental ring -->
+  <circle cx="160" cy="154" r="95" fill="none" stroke="#c084fc" stroke-width="1" stroke-dasharray="3 5" opacity="0.55"/>
+
+  <!-- Three Golden Stars of the Trilogy (República 550 · Dubois · Los Diez) -->
+  <g fill="#fef08a" filter="url(#glow)">
+    <polygon points="160,64 163.5,73 173,73.5 165.5,79.5 168,89 160,83.5 152,89 154.5,79.5 147,73.5 156.5,73"/>
+    <polygon points="122,78 124.5,84.5 131.5,85 126,89.2 127.8,96 122,92 116.2,96 118,89.2 112.5,85 119.5,84.5" opacity="0.9"/>
+    <polygon points="198,78 200.5,84.5 207.5,85 202,89.2 203.8,96 198,92 192.2,96 194,89.2 188.5,85 195.5,84.5" opacity="0.9"/>
+  </g>
+
+  <!-- Crescent moon behind mansion tower -->
+  <path d="M188 108 A28 28 0 1 1 144 102 A22 22 0 1 0 188 108 Z" fill="#fde68a" opacity="0.32"/>
+
+  <!-- Central Haunted Heritage Mansion + Medieval Tower Silhouette -->
+  <g fill="url(#antiqueGold)">
+    <!-- Tall tower (Casa de los Diez / Dubois turret) -->
+    <polygon points="160,96 144,126 176,126"/>
+    <rect x="148" y="126" width="24" height="72"/>
+    <!-- Left & right Tudor mansion wings (República 550) -->
+    <polygon points="104,154 128,130 150,154"/>
+    <rect x="108" y="154" width="40" height="44"/>
+    <polygon points="170,154 192,130 216,154"/>
+    <rect x="172" y="154" width="40" height="44"/>
+    <!-- Ground plinth -->
+    <rect x="96" y="198" width="128" height="7" rx="3.5"/>
+  </g>
+
+  <!-- Glowing haunted arched windows & portal -->
+  <g fill="#1c0b33">
+    <path d="M156 146 A4 4 0 0 1 164 146 L164 156 L156 156 Z"/>
+    <path d="M153 198 L153 176 A7 7 0 0 1 167 176 L167 198 Z"/>
+    <rect x="118" y="164" width="8" height="12" rx="2"/>
+    <rect x="132" y="164" width="8" height="12" rx="2"/>
+    <rect x="180" y="164" width="8" height="12" rx="2"/>
+    <rect x="194" y="164" width="8" height="12" rx="2"/>
+  </g>
+  <!-- Spectral candlelight glow inside central turret window -->
+  <circle cx="160" cy="149" r="3.2" fill="#e9d5ff" filter="url(#glow)"/>
+
+  <!-- Golden Engraved Ribbon Banner -->
+  <path d="M46 218 L274 218 L264 252 L56 252 Z" fill="url(#ribbonGrad)" stroke="url(#antiqueGold)" stroke-width="2.5"/>
+  <text
+    x="160"
+    y="240"
+    text-anchor="middle"
+    font-family="Cinzel, Georgia, serif"
+    font-size="14.5"
+    font-weight="800"
+    letter-spacing="2"
+    fill="#fef08a"
+  >TRILOGÍA EMBRUJADA</text>
+</svg>

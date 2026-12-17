@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <defs>
+    <radialGradient id="crimsonAura" cx="50%" cy="46%" r="50%">
+      <stop offset="0%" stop-color="#ef4444" stop-opacity="0.45"/>
+      <stop offset="60%" stop-color="#7f1d1d" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#090d16" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="brassRing" x1="20%" y1="15%" x2="85%" y2="85%">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="35%" stop-color="#f59e0b"/>
+      <stop offset="70%" stop-color="#b45309"/>
+      <stop offset="100%" stop-color="#fde68a"/>
+    </linearGradient>
+    <linearGradient id="handleWood" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#991b1b"/>
+      <stop offset="50%" stop-color="#450a0a"/>
+      <stop offset="100%" stop-color="#7f1d1d"/>
+    </linearGradient>
+    <radialGradient id="glassLens" cx="35%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#e0f2fe" stop-opacity="0.72"/>
+      <stop offset="45%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="85%" stop-color="#0f172a" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#7f1d1d" stop-opacity="0.5"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Ambient Red-Gold Detective Aura -->
+  <circle cx="100" cy="96" r="88" fill="url(#crimsonAura)"/>
+
+  <!-- Crest Outer Ring -->
+  <circle cx="100" cy="96" r="76" stroke="url(#brassRing)" stroke-width="2.5" stroke-dasharray="5 5" opacity="0.65"/>
+
+  <!-- Ornate Magnifying Glass Handle -->
+  <g transform="rotate(42 100 96)">
+    <!-- Brass Ferrule -->
+    <rect x="92" y="130" width="16" height="16" rx="4" fill="url(#brassRing)" stroke="#451a03" stroke-width="1.5"/>
+    <!-- Deep Crimson Mahogany Handle -->
+    <rect x="93" y="143" width="14" height="44" rx="7" fill="url(#handleWood)" stroke="url(#brassRing)" stroke-width="2"/>
+    <!-- Brass Pommel Cap -->
+    <circle cx="100" cy="184" r="6.5" fill="url(#brassRing)" stroke="#451a03" stroke-width="1.4"/>
+  </g>
+
+  <!-- Magnifying Glass Frame -->
+  <circle cx="88" cy="84" r="46" fill="#0b1120" stroke="url(#brassRing)" stroke-width="9"/>
+  <circle cx="88" cy="84" r="41" fill="url(#glassLens)" stroke="#fef3c7" stroke-width="1.5" stroke-opacity="0.7"/>
+
+  <!-- Subtle Historical Map Grid Inside Lens -->
+  <g stroke="#fde68a" stroke-opacity="0.24" stroke-width="1">
+    <line x1="56" y1="84" x2="120" y2="84"/>
+    <line x1="88" y1="52" x2="88" y2="116"/>
+    <circle cx="88" cy="84" r="18" fill="none" stroke-dasharray="3 3"/>
+  </g>
+
+  <!-- Crimson Clue Target Crosshair Inside Lens -->
+  <circle cx="88" cy="84" r="6" fill="#ef4444" fill-opacity="0.35" stroke="#fca5a5" stroke-width="1.6"/>
+  <circle cx="88" cy="84" r="2.2" fill="#fef08a"/>
+
+  <!-- Glass Specular Highlight -->
+  <path d="M62 68 C68 56 80 51 94 52" stroke="#ffffff" stroke-width="4" stroke-linecap="round" opacity="0.7"/>
+  <path d="M58 78 C59 74 60 71 62 69" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" opacity="0.5"/>
+
+  <!-- Detective Sparkles -->
+  <path d="M148 42 L151 50 L159 53 L151 56 L148 64 L145 56 L137 53 L145 50 Z" fill="#fef08a"/>
+  <path d="M40 132 L42 137 L47 139 L42 141 L40 146 L38 141 L33 139 L38 137 Z" fill="#fca5a5"/>
+</svg>

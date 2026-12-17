@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1f070c"/>
+      <stop offset="55%" stop-color="#450a0a"/>
+      <stop offset="100%" stop-color="#090d16"/>
+    </linearGradient>
+    <radialGradient id="moon" cx="72%" cy="30%" r="36%">
+      <stop offset="0%" stop-color="#fca5a5" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#dc2626" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#450a0a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="320" fill="url(#bg)"/>
+  <circle cx="460" cy="94" r="140" fill="url(#moon)"/>
+  <circle cx="460" cy="94" r="34" fill="#fee2e2" opacity="0.85"/>
+  <!-- Andean foothills silhouette -->
+  <path d="M0 215 L95 160 L195 198 L310 142 L430 185 L540 150 L640 180 L640 320 L0 320 Z" fill="#18070c"/>
+  <!-- Winding old Camino Real -->
+  <path d="M220 320 Q300 250 370 210 Q420 182 470 175" stroke="#7f1d1d" stroke-width="26" stroke-linecap="round" opacity="0.45"/>
+  <!-- Bandit rider silhouette -->
+  <g fill="#07050a" transform="translate(215 152)">
+    <path d="M35 88 C38 66 56 54 84 52 C104 50 118 42 126 28 L138 30 L132 48 C142 54 146 66 142 84 L152 114 L138 114 L128 88 L98 86 L86 114 L72 114 L78 86 L56 88 L46 114 L32 114 Z"/>
+    <ellipse cx="90" cy="24" rx="18" ry="6"/>
+    <rect x="80" y="10" width="20" height="14" rx="4"/>
+    <path d="M74 30 L108 32 L114 58 L68 58 Z"/>
+  </g>
+  <!-- Crimson mist & glowing lantern -->
+  <ellipse cx="320" cy="285" rx="310" ry="42" fill="#dc2626" opacity="0.18"/>
+  <circle cx="496" cy="216" r="24" fill="#f59e0b" opacity="0.25"/>
+  <circle cx="496" cy="216" r="5" fill="#fef08a"/>
+</svg>

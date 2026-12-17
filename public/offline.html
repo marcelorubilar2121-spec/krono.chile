@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#2C1E16" />
+    <title>Sin Conexión · Crónicas y Misterios de Santiago</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        min-height: 100dvh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 24px;
+        background: radial-gradient(ellipse at top, #2c1e16 0%, #1c140d 58%, #110c08 100%);
+        color: #f4e8d1;
+        font-family: Georgia, "Times New Roman", serif;
+      }
+      .card {
+        width: 100%;
+        max-width: 420px;
+        border-radius: 24px;
+        border: 1.5px solid rgba(251, 191, 36, 0.45);
+        background: rgba(28, 20, 13, 0.94);
+        padding: 28px 24px;
+        text-align: center;
+        box-shadow: 0 24px 64px rgba(0, 0, 0, 0.65);
+      }
+      .badge {
+        width: 72px;
+        height: 72px;
+        margin: 0 auto 16px;
+        border-radius: 20px;
+        border: 2px solid rgba(251, 191, 36, 0.65);
+        overflow: hidden;
+      }
+      .badge img {
+        width: 100%;
+        height: 100%;
+        display: block;
+      }
+      h1 {
+        margin: 0 0 10px;
+        font-size: 22px;
+        color: #fef3c7;
+        letter-spacing: 0.03em;
+      }
+      p {
+        margin: 0 0 22px;
+        font-family: system-ui, -apple-system, sans-serif;
+        font-size: 14px;
+        line-height: 1.55;
+        color: rgba(244, 232, 209, 0.85);
+      }
+      button {
+        appearance: none;
+        border: none;
+        border-radius: 14px;
+        padding: 12px 22px;
+        font-size: 13px;
+        font-weight: 800;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        color: #1c140d;
+        background: linear-gradient(90deg, #f59e0b, #fde047);
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="card">
+      <div class="badge">
+        <img src="/icons/icon-192x192.png" alt="Crónicas y Misterios de Santiago" />
+      </div>
+      <h1>Sin conexión a la cartografía</h1>
+      <p>
+        Parece que perdiste momentáneamente la señal. Tu progreso, XP y Mi
+        Grimorio siguen guardados de forma segura en tu dispositivo. Recupera la
+        conexión para volver a explorar Santiago.
+      </p>
+      <button type="button" onclick="window.location.reload()">
+        Reintentar conexión
+      </button>
+    </main>
+  </body>
+</html>

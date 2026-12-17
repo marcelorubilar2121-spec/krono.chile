@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <defs>
+    <radialGradient id="alchemyBg" cx="50%" cy="48%" r="72%">
+      <stop offset="0%" stop-color="#0a5f46" />
+      <stop offset="48%" stop-color="#064E3B" />
+      <stop offset="100%" stop-color="#041511" />
+    </radialGradient>
+    <radialGradient id="potionGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.7" />
+      <stop offset="55%" stop-color="#059669" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#041511" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="antiqueGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f3d68a" />
+      <stop offset="50%" stop-color="#c8a24a" />
+      <stop offset="100%" stop-color="#7c5c1f" />
+    </linearGradient>
+    <linearGradient id="cauldronIron" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#27312e" />
+      <stop offset="45%" stop-color="#0e1413" />
+      <stop offset="100%" stop-color="#050808" />
+    </linearGradient>
+  </defs>
+
+  <rect width="640" height="360" fill="url(#alchemyBg)" />
+  <circle cx="320" cy="185" r="150" fill="url(#potionGlow)" />
+
+  <!-- Ornate Aged Gold Frame -->
+  <rect x="16" y="16" width="608" height="328" rx="18" stroke="url(#antiqueGold)" stroke-width="2.5" opacity="0.65" />
+  <rect x="24" y="24" width="592" height="312" rx="14" stroke="url(#antiqueGold)" stroke-width="1" stroke-dasharray="6 5" opacity="0.45" />
+
+  <!-- Mystical Celestial Rings & Stars -->
+  <circle cx="320" cy="180" r="118" stroke="#c8a24a" stroke-width="1" stroke-dasharray="4 6" opacity="0.45" />
+  <circle cx="115" cy="95" r="2.2" fill="#f3d68a" opacity="0.8" />
+  <circle cx="525" cy="88" r="2.5" fill="#34d399" opacity="0.85" />
+  <circle cx="490" cy="255" r="2" fill="#f3d68a" opacity="0.7" />
+  <circle cx="152" cy="260" r="2.2" fill="#34d399" opacity="0.7" />
+
+  <!-- Rising Emerald Alchemical Vapor -->
+  <path d="M292 162 C276 130, 304 110, 290 78 C283 62, 298 50, 308 42" stroke="#34d399" stroke-width="4" stroke-linecap="round" opacity="0.6" />
+  <path d="M322 156 C338 124, 308 102, 326 68 C334 52, 322 40, 316 34" stroke="#6ee7b7" stroke-width="4.5" stroke-linecap="round" opacity="0.72" />
+  <path d="M350 162 C366 134, 344 114, 358 84" stroke="#10b981" stroke-width="3.5" stroke-linecap="round" opacity="0.55" />
+
+  <!-- Bubbles -->
+  <circle cx="298" cy="144" r="6" fill="#6ee7b7" stroke="#064E3B" stroke-width="1.5" />
+  <circle cx="326" cy="134" r="8" fill="#34d399" stroke="#064E3B" stroke-width="1.5" />
+  <circle cx="344" cy="148" r="5" fill="#a7f3d0" />
+  <circle cx="312" cy="116" r="4.5" fill="#6ee7b7" opacity="0.85" />
+
+  <!-- Black Alchemical Cauldron -->
+  <ellipse cx="320" cy="280" rx="88" ry="14" fill="#020806" opacity="0.65" />
+  <!-- Feet -->
+  <path d="M268 256 L258 282 L274 282 L282 260 Z" fill="#0c1110" stroke="#c8a24a" stroke-width="1.2" />
+  <path d="M372 256 L382 282 L366 282 L358 260 Z" fill="#0c1110" stroke="#c8a24a" stroke-width="1.2" />
+  <!-- Handles -->
+  <path d="M248 188 C228 190, 228 218, 250 220" stroke="#c8a24a" stroke-width="4" stroke-linecap="round" fill="none" />
+  <path d="M392 188 C412 190, 412 218, 390 220" stroke="#c8a24a" stroke-width="4" stroke-linecap="round" fill="none" />
+  <!-- Body -->
+  <path d="M254 174 C244 218, 260 264, 320 266 C380 264, 396 218, 386 174 Z" fill="url(#cauldronIron)" stroke="#c8a24a" stroke-width="2" />
+  <!-- Rim & Emerald Potion Surface -->
+  <ellipse cx="320" cy="174" rx="68" ry="15" fill="#111817" stroke="url(#antiqueGold)" stroke-width="2.5" />
+  <ellipse cx="320" cy="174" rx="58" ry="10" fill="#10b981" />
+  <ellipse cx="320" cy="173" rx="46" ry="6" fill="#6ee7b7" opacity="0.78" />
+
+  <!-- Label Banner -->
+  <text x="320" y="318" text-anchor="middle" fill="#f3d68a" font-family="Georgia, serif" font-size="16" font-weight="bold" letter-spacing="3">
+    BRUJILDOS DE ANTAÑO · SANTIAGO
+  </text>
+</svg>

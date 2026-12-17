@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b1730"/>
+      <stop offset="60%" stop-color="#172554"/>
+      <stop offset="100%" stop-color="#090d16"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="320" fill="url(#bg)"/>
+  <circle cx="320" cy="128" r="110" fill="#f59e0b" opacity="0.16"/>
+  <!-- Neoclassical monument / colonial facade -->
+  <path d="M180 280 V168 L320 92 L460 168 V280 Z" fill="#0f172a" stroke="#fbbf24" stroke-opacity="0.55" stroke-width="2.5"/>
+  <rect x="216" y="176" width="24" height="92" rx="4" fill="#1e293b" stroke="#fde68a" stroke-opacity="0.45"/>
+  <rect x="276" y="176" width="24" height="92" rx="4" fill="#1e293b" stroke="#fde68a" stroke-opacity="0.45"/>
+  <rect x="340" y="176" width="24" height="92" rx="4" fill="#1e293b" stroke="#fde68a" stroke-opacity="0.45"/>
+  <rect x="400" y="176" width="24" height="92" rx="4" fill="#1e293b" stroke="#fde68a" stroke-opacity="0.45"/>
+  <rect x="155" y="268" width="330" height="16" rx="4" fill="#1e293b" stroke="#fbbf24" stroke-opacity="0.5"/>
+</svg>

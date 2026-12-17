@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <defs>
+    <linearGradient id="prussianBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E3A8A" />
+      <stop offset="52%" stop-color="#172554" />
+      <stop offset="100%" stop-color="#450a0a" />
+    </linearGradient>
+    <radialGradient id="cannonGlow" cx="50%" cy="48%" r="55%">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.52" />
+      <stop offset="50%" stop-color="#DC2626" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#172554" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="goldFrame" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef08a" />
+      <stop offset="50%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#92400e" />
+    </linearGradient>
+  </defs>
+
+  <rect width="640" height="360" fill="url(#prussianBg)" />
+  <circle cx="320" cy="172" r="165" fill="url(#cannonGlow)" />
+
+  <!-- Ornate Gold Military Border -->
+  <rect x="16" y="16" width="608" height="328" rx="18" stroke="url(#goldFrame)" stroke-width="2.5" opacity="0.8" />
+  <rect x="24" y="24" width="592" height="312" rx="14" stroke="#DC2626" stroke-width="1.2" stroke-dasharray="7 5" opacity="0.55" />
+
+  <!-- Gunpowder Smoke Clouds -->
+  <circle cx="170" cy="225" r="46" fill="#cbd5e1" opacity="0.14" />
+  <circle cx="215" cy="215" r="34" fill="#e2e8f0" opacity="0.12" />
+  <circle cx="465" cy="222" r="48" fill="#cbd5e1" opacity="0.14" />
+  <circle cx="420" cy="212" r="36" fill="#f8fafc" opacity="0.1" />
+
+  <!-- Tactical Advance Arrows -->
+  <path d="M105 240 Q200 185, 275 182" stroke="#60a5fa" stroke-width="4" stroke-dasharray="10 6" stroke-linecap="round" fill="none" />
+  <polygon points="282,182 266,174 268,191" fill="#60a5fa" />
+  <path d="M535 240 Q440 185, 365 182" stroke="#f87171" stroke-width="4" stroke-dasharray="10 6" stroke-linecap="round" fill="none" />
+  <polygon points="358,182 374,174 372,191" fill="#f87171" />
+
+  <!-- Crossed Sabers Emblem -->
+  <g transform="translate(320 165)">
+    <circle cx="0" cy="0" r="68" fill="#0f172a" fill-opacity="0.55" stroke="url(#goldFrame)" stroke-width="2.5" />
+    <!-- Left-to-Right Saber -->
+    <path d="M-46 42 L38 -42 L44 -48 L42 -36 L-40 46 Z" fill="#e2e8f0" stroke="#f59e0b" stroke-width="1.2" />
+    <path d="M-48 30 L-30 48" stroke="url(#goldFrame)" stroke-width="5" stroke-linecap="round" />
+    <path d="M-46 44 L-58 56" stroke="#78350f" stroke-width="6" stroke-linecap="round" />
+    <!-- Right-to-Left Saber -->
+    <path d="M46 42 L-38 -42 L-44 -48 L-42 -36 L40 46 Z" fill="#f8fafc" stroke="#f59e0b" stroke-width="1.2" />
+    <path d="M48 30 L30 48" stroke="url(#goldFrame)" stroke-width="5" stroke-linecap="round" />
+    <path d="M46 44 L58 56" stroke="#78350f" stroke-width="6" stroke-linecap="round" />
+    <!-- Center Chilean Star -->
+    <polygon points="0,-20 5,-6 19,-6 8,3 12,17 0,9 -12,17 -8,3 -19,-6 -5,-6" fill="url(#goldFrame)" stroke="#451a03" stroke-width="1.2" />
+  </g>
+
+  <text x="320" y="316" text-anchor="middle" fill="#fef08a" font-family="Georgia, serif" font-size="16" font-weight="bold" letter-spacing="3">
+    BATALLAS HISTÓRICAS · CHILE 1811–1891
+  </text>
+</svg>

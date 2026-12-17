@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1a0b1e"/>
+      <stop offset="55%" stop-color="#4c0519"/>
+      <stop offset="100%" stop-color="#090d16"/>
+    </linearGradient>
+    <radialGradient id="beam" cx="50%" cy="22%" r="55%">
+      <stop offset="0%" stop-color="#fde047" stop-opacity="0.45"/>
+      <stop offset="55%" stop-color="#f43f5e" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#090d16" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="320" fill="url(#bg)"/>
+  <rect width="640" height="320" fill="url(#beam)"/>
+  <!-- Stadium floodlight beams -->
+  <polygon points="110,48 270,290 190,290" fill="#fef08a" opacity="0.09"/>
+  <polygon points="530,48 450,290 370,290" fill="#fef08a" opacity="0.09"/>
+  <circle cx="110" cy="48" r="10" fill="#fef9c3"/>
+  <circle cx="530" cy="48" r="10" fill="#fef9c3"/>
+  <!-- Historic stadium colosseum silhouette -->
+  <path d="M55 245 Q320 155 585 245 L585 320 L55 320 Z" fill="#180a16" stroke="#fb7185" stroke-opacity="0.45" stroke-width="2"/>
+  <path d="M110 265 Q320 205 530 265" stroke="#fde047" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="8 6"/>
+  <!-- Golden trophy crest center -->
+  <g transform="translate(278 96)" stroke="#fde047" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="rgba(244,63,94,0.22)">
+    <path d="M14 28H6a10 10 0 0 1 0-20h8M70 28h8a10 10 0 0 0 0-20h-8M14 82h56M34 52v12c0 4-3 7-7 9-6 3-10 8-10 15M50 52v12c0 4 3 7 7 9 6 3 10 8 10 15M70 4H14v24a28 28 0 0 0 56 0V4Z"/>
+  </g>
+</svg>

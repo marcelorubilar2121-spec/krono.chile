@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" fill="none">
+  <defs>
+    <radialGradient id="dinoGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#22c55e" stop-opacity="0.5"/>
+      <stop offset="65%" stop-color="#14532d" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#090d16" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="goldRim" x1="15%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="40%" stop-color="#eab308"/>
+      <stop offset="75%" stop-color="#a16207"/>
+      <stop offset="100%" stop-color="#fde047"/>
+    </linearGradient>
+    <linearGradient id="medalCore" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#14532d"/>
+      <stop offset="55%" stop-color="#064e3b"/>
+      <stop offset="100%" stop-color="#052e16"/>
+    </linearGradient>
+    <linearGradient id="hatCrown" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#d6a36c"/>
+      <stop offset="55%" stop-color="#9a6434"/>
+      <stop offset="100%" stop-color="#5c3618"/>
+    </linearGradient>
+    <linearGradient id="hatBrim" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#7c4a21"/>
+      <stop offset="50%" stop-color="#c68f55"/>
+      <stop offset="100%" stop-color="#6b3d1a"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Ambient Jurassic Emerald Aura -->
+  <circle cx="110" cy="110" r="102" fill="url(#dinoGlow)"/>
+
+  <!-- Ribbon Tail Behind Medal -->
+  <path d="M74 166 L58 206 L82 195 L98 212 L106 174 Z" fill="#15803d" stroke="url(#goldRim)" stroke-width="2"/>
+  <path d="M146 166 L162 206 L138 195 L122 212 L114 174 Z" fill="#166534" stroke="url(#goldRim)" stroke-width="2"/>
+
+  <!-- Outer Forged Medal Disc -->
+  <circle cx="110" cy="106" r="76" fill="url(#medalCore)" stroke="url(#goldRim)" stroke-width="6"/>
+  <circle cx="110" cy="106" r="66" stroke="#86efac" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="4 4"/>
+
+  <!-- Subtle Fossil Ammonite Spiral Background -->
+  <path d="M110 134 C94 134 86 121 90 109 C94 97 109 93 120 99 C132 105 135 122 125 133 C114 146 93 147 82 135" stroke="#4ade80" stroke-opacity="0.24" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Paleontologist Wide-Brimmed Expedition Hat -->
+  <g transform="translate(0 -4)">
+    <!-- Hat Crown -->
+    <path d="M70 104 C72 72 86 58 102 62 C108 64 112 64 118 62 C134 58 148 72 150 104 Z" fill="url(#hatCrown)" stroke="#fef08a" stroke-width="2.2" stroke-linejoin="round"/>
+    <!-- Center Crown Crease -->
+    <path d="M96 66 C105 74 115 74 124 66" stroke="#451a03" stroke-opacity="0.55" stroke-width="2.5" stroke-linecap="round"/>
+    <!-- Hat Band with Gold Buckle -->
+    <path d="M70 98 Q110 106 150 98 L150 107 Q110 115 70 107 Z" fill="#3f1d0b" stroke="#fbbf24" stroke-width="1.4"/>
+    <rect x="103" y="99" width="14" height="10" rx="2.5" fill="url(#goldRim)" stroke="#451a03" stroke-width="1.2"/>
+    <!-- Wide Expedition Brim -->
+    <path d="M44 108 C62 119 158 119 176 108 C164 98 146 100 110 102 C74 100 56 98 44 108 Z" fill="url(#hatBrim)" stroke="#fef08a" stroke-width="2.2" stroke-linejoin="round"/>
+    <path d="M52 110 C78 122 142 122 168 110" stroke="#fde68a" stroke-opacity="0.65" stroke-width="1.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Three-Toed Dinosaur Footprint Crest Below Hat -->
+  <g transform="translate(110 144)" fill="#86efac" stroke="#052e16" stroke-width="1.2">
+    <ellipse cx="0" cy="4" rx="7" ry="9"/>
+    <path d="M-3 -3 L-11 -16 L-1 -9 Z"/>
+    <path d="M0 -5 L0 -20 L5 -5 Z"/>
+    <path d="M3 -3 L12 -16 L2 -9 Z"/>
+  </g>
+
+  <!-- Golden Expedition Stars -->
+  <path d="M54 62 L56.5 68 L62.5 70.5 L56.5 73 L54 79 L51.5 73 L45.5 70.5 L51.5 68 Z" fill="#fef08a"/>
+  <path d="M168 58 L170 63 L175 65 L170 67 L168 72 L166 67 L161 65 L166 63 Z" fill="#86efac"/>
+</svg>

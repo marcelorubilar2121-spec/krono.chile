@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 140" fill="none">
+  <defs>
+    <radialGradient id="gqBg" cx="50%" cy="38%" r="62%">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="65%" stop-color="#1D4ED8"/>
+      <stop offset="100%" stop-color="#1e3a8a"/>
+    </radialGradient>
+  </defs>
+  <circle cx="70" cy="70" r="64" fill="url(#gqBg)" stroke="#DC2626" stroke-width="6"/>
+  <circle cx="70" cy="70" r="53" fill="#0f172a" stroke="#FBBF24" stroke-width="2" stroke-dasharray="4 3"/>
+  <!-- Republican Landmark Columns -->
+  <path d="M40 94 H100 M44 58 L70 40 L96 58 Z" stroke="#FFFFFF" stroke-width="3" fill="#1D4ED8" stroke-linejoin="round"/>
+  <path d="M49 60 V90 M63 60 V90 M77 60 V90 M91 60 V90" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+  <!-- Crimson historic ribbon accent -->
+  <path d="M42 104 Q70 115 98 104" stroke="#DC2626" stroke-width="3.5" stroke-linecap="round"/>
+</svg>
